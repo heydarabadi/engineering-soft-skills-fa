@@ -2,6 +2,8 @@
 
 # The Effective Engineer
 
+<img src="cover.jpg" width="170" alt="جلد کتاب The Effective Engineer">
+
 [نسخهٔ کامل کتاب، ۲۱۰ صفحه](The%20Effective%20Engineer.pdf) · [صفحهٔ نویسنده](https://effectiveengineer.com/book) · [منبع فایل](https://book.yellowday.day/Computer%20Science/The%20Effective%20Engineer.pdf)
 
 هر ۱۰ فصل از روی متن کامل همان فصل بازنویسی شده‌اند. [سخن پایانی](The%20Effective%20Engineer.pdf#page=176) و [پیوست منابع](The%20Effective%20Engineer.pdf#page=179) پس از فصل دهم قرار دارند. [فصل ۴](04-chapter.md) با نمونهٔ رسمی نیز تطبیق داده شده است. [نمونهٔ محلی فصل ۴](sources/The%20Effective%20Engineer%20-%20Official%20Sample.pdf) نیز در پوشه باقی است. شماره‌های زیر به صفحات نسخهٔ کاملِ محلی اشاره دارند.
