@@ -2,6 +2,8 @@
 
 # غلبه بر رفتارهای تدافعی سازمان
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Overcoming Organizational Defenses">
 
 [منبع تصویر جلد](https://images-na.ssl-images-amazon.com/images/P/0205123384.01.L.jpg)

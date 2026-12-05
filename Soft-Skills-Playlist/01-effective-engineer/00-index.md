@@ -2,6 +2,8 @@
 
 # The Effective Engineer
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب The Effective Engineer">
 
 [نسخهٔ کامل کتاب، ۲۱۰ صفحه](The%20Effective%20Engineer.pdf) · [صفحهٔ نویسنده](https://effectiveengineer.com/book) · [منبع فایل](https://book.yellowday.day/Computer%20Science/The%20Effective%20Engineer.pdf)

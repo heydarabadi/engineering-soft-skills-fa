@@ -2,6 +2,8 @@
 
 # Getting to Yes
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Getting to Yes">
 
 [منبع تصویر جلد](https://images-na.ssl-images-amazon.com/images/P/0140157352.01.L.jpg)

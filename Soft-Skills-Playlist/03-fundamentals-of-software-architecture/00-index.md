@@ -2,6 +2,8 @@
 
 # Fundamentals of Software Architecture
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Fundamentals of Software Architecture">
 
 فصل‌بندی و محتوای نسخهٔ PDF در دسترس بررسی شده است. شماره‌ها به صفحات فایل اشاره دارند، مگر آنکه کنار شماره «چاپی» نوشته شده باشد.

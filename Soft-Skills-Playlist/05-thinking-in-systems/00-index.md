@@ -2,6 +2,8 @@
 
 # Thinking in Systems: A Primer | تفکر سیستمی
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Thinking in Systems">
 
 دانلا اچ. میدوز · به‌کوشش دیانا رایت · نسخهٔ Earthscan در این پوشه. [فایل کتاب](01%20-%20Thinking%20in%20Systems.pdf) · [بازگشت به پلی‌لیست](../00-START-HERE.md)

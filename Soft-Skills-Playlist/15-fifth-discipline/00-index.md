@@ -2,6 +2,8 @@
 
 # The Fifth Discipline ـ پنجمین فرمان
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب The Fifth Discipline">
 
 [منبع تصویر جلد](https://images-na.ssl-images-amazon.com/images/P/0385260954.01.L.jpg)

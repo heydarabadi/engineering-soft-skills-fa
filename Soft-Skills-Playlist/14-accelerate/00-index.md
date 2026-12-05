@@ -2,6 +2,8 @@
 
 # Accelerate
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Accelerate">
 
 [منبع تصویر جلد](https://images-na.ssl-images-amazon.com/images/P/1942788339.01.L.jpg)

@@ -2,6 +2,8 @@
 
 # An Elegant Puzzle
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب An Elegant Puzzle">
 
 ویل لارسن، انتشارات Stripe Press، ۲۰۱۹ · [کتاب در همین پوشه](An%20Elegant%20Puzzle.pdf)

@@ -2,6 +2,8 @@
 
 # استراتژی خوب، استراتژی بد | ریچارد روملت
 
+[دریافت یک‌جای درس‌های فارسی این کتاب (PDF)](study-guide-fa.pdf)
+
 <img src="cover.jpg" width="170" alt="جلد کتاب Good Strategy/Bad Strategy">
 
 [منبع تصویر جلد](https://images.penguinrandomhouse.com/cover/9780307886231)
