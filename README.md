@@ -8,36 +8,49 @@
 
 <table dir="rtl">
 <tr>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/01-effective-engineer/00-index.md"><img src="Soft-Skills-Playlist/01-effective-engineer/cover.jpg" width="110" alt="جلد The Effective Engineer"><br>۱. The Effective Engineer</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/06-difficult-conversations/00-index.md"><img src="Soft-Skills-Playlist/06-difficult-conversations/cover.jpg" width="110" alt="جلد Difficult Conversations"><br>۲. Difficult Conversations</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/07-getting-to-yes/00-index.md"><img src="Soft-Skills-Playlist/07-getting-to-yes/cover.jpg" width="110" alt="جلد Getting to Yes"><br>۳. Getting to Yes</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/10-fearless-organization/00-index.md"><img src="Soft-Skills-Playlist/10-fearless-organization/cover.jpg" width="110" alt="جلد The Fearless Organization"><br>۴. The Fearless Organization</a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/01-effective-engineer/00-index.md"><img src="Soft-Skills-Playlist/01-effective-engineer/cover.jpg" width="200" alt="جلد The Effective Engineer"></a><br><a href="Soft-Skills-Playlist/01-effective-engineer/00-index.md"><strong>۱. <bdi dir="ltr">The Effective Engineer</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/06-difficult-conversations/00-index.md"><img src="Soft-Skills-Playlist/06-difficult-conversations/cover.jpg" width="200" alt="جلد Difficult Conversations"></a><br><a href="Soft-Skills-Playlist/06-difficult-conversations/00-index.md"><strong>۲. <bdi dir="ltr">Difficult Conversations</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/07-getting-to-yes/00-index.md"><img src="Soft-Skills-Playlist/07-getting-to-yes/cover.jpg" width="200" alt="جلد Getting to Yes"></a><br><a href="Soft-Skills-Playlist/07-getting-to-yes/00-index.md"><strong>۳. <bdi dir="ltr">Getting to Yes</bdi></strong></a></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/02-staff-engineers-path/00-index.md"><img src="Soft-Skills-Playlist/02-staff-engineers-path/cover.jpg" width="110" alt="جلد The Staff Engineer’s Path"><br>۵. The Staff Engineer’s Path</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/05-thinking-in-systems/00-index.md"><img src="Soft-Skills-Playlist/05-thinking-in-systems/cover.jpg" width="110" alt="جلد Thinking in Systems"><br>۶. Thinking in Systems</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/03-fundamentals-of-software-architecture/00-index.md"><img src="Soft-Skills-Playlist/03-fundamentals-of-software-architecture/cover.jpg" width="110" alt="جلد Fundamentals of Software Architecture"><br>۷. Fundamentals of Software Architecture</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/04-software-architect-elevator/00-index.md"><img src="Soft-Skills-Playlist/04-software-architect-elevator/cover.jpg" width="110" alt="جلد The Software Architect Elevator"><br>۸. The Software Architect Elevator</a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/10-fearless-organization/00-index.md"><img src="Soft-Skills-Playlist/10-fearless-organization/cover.jpg" width="200" alt="جلد The Fearless Organization"></a><br><a href="Soft-Skills-Playlist/10-fearless-organization/00-index.md"><strong>۴. <bdi dir="ltr">The Fearless Organization</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/02-staff-engineers-path/00-index.md"><img src="Soft-Skills-Playlist/02-staff-engineers-path/cover.jpg" width="200" alt="جلد The Staff Engineer’s Path"></a><br><a href="Soft-Skills-Playlist/02-staff-engineers-path/00-index.md"><strong>۵. <bdi dir="ltr">The Staff Engineer’s Path</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/05-thinking-in-systems/00-index.md"><img src="Soft-Skills-Playlist/05-thinking-in-systems/cover.jpg" width="200" alt="جلد Thinking in Systems"></a><br><a href="Soft-Skills-Playlist/05-thinking-in-systems/00-index.md"><strong>۶. <bdi dir="ltr">Thinking in Systems</bdi></strong></a></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/08-managers-path/00-index.md"><img src="Soft-Skills-Playlist/08-managers-path/cover.jpg" width="110" alt="جلد The Manager’s Path"><br>۹. The Manager’s Path</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/09-high-output-management/00-index.md"><img src="Soft-Skills-Playlist/09-high-output-management/cover.jpg" width="110" alt="جلد High Output Management"><br>۱۰. High Output Management</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/11-an-elegant-puzzle/00-index.md"><img src="Soft-Skills-Playlist/11-an-elegant-puzzle/cover.jpg" width="110" alt="جلد An Elegant Puzzle"><br>۱۱. An Elegant Puzzle</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/13-phoenix-project/00-index.md"><img src="Soft-Skills-Playlist/13-phoenix-project/cover.jpg" width="110" alt="جلد The Phoenix Project"><br>۱۲. The Phoenix Project</a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/03-fundamentals-of-software-architecture/00-index.md"><img src="Soft-Skills-Playlist/03-fundamentals-of-software-architecture/cover.jpg" width="200" alt="جلد Fundamentals of Software Architecture"></a><br><a href="Soft-Skills-Playlist/03-fundamentals-of-software-architecture/00-index.md"><strong>۷. <bdi dir="ltr">Fundamentals of Software Architecture</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/04-software-architect-elevator/00-index.md"><img src="Soft-Skills-Playlist/04-software-architect-elevator/cover.jpg" width="200" alt="جلد The Software Architect Elevator"></a><br><a href="Soft-Skills-Playlist/04-software-architect-elevator/00-index.md"><strong>۸. <bdi dir="ltr">The Software Architect Elevator</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/08-managers-path/00-index.md"><img src="Soft-Skills-Playlist/08-managers-path/cover.jpg" width="200" alt="جلد The Manager’s Path"></a><br><a href="Soft-Skills-Playlist/08-managers-path/00-index.md"><strong>۹. <bdi dir="ltr">The Manager’s Path</bdi></strong></a></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/12-team-topologies/00-index.md"><img src="Soft-Skills-Playlist/12-team-topologies/cover.jpg" width="110" alt="جلد Team Topologies"><br>۱۳. Team Topologies</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/14-accelerate/00-index.md"><img src="Soft-Skills-Playlist/14-accelerate/cover.jpg" width="110" alt="جلد Accelerate"><br>۱۴. Accelerate</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/15-fifth-discipline/00-index.md"><img src="Soft-Skills-Playlist/15-fifth-discipline/cover.jpg" width="110" alt="جلد The Fifth Discipline"><br>۱۵. The Fifth Discipline</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/16-good-strategy-bad-strategy/00-index.md"><img src="Soft-Skills-Playlist/16-good-strategy-bad-strategy/cover.jpg" width="110" alt="جلد Good Strategy/Bad Strategy"><br>۱۶. Good Strategy/Bad Strategy</a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/09-high-output-management/00-index.md"><img src="Soft-Skills-Playlist/09-high-output-management/cover.jpg" width="200" alt="جلد High Output Management"></a><br><a href="Soft-Skills-Playlist/09-high-output-management/00-index.md"><strong>۱۰. <bdi dir="ltr">High Output Management</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/11-an-elegant-puzzle/00-index.md"><img src="Soft-Skills-Playlist/11-an-elegant-puzzle/gallery-photo.jpg" width="200" alt="جلد An Elegant Puzzle"></a><br><a href="Soft-Skills-Playlist/11-an-elegant-puzzle/00-index.md"><strong>۱۱. <bdi dir="ltr">An Elegant Puzzle</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/13-phoenix-project/00-index.md"><img src="Soft-Skills-Playlist/13-phoenix-project/cover.jpg" width="200" alt="جلد The Phoenix Project"></a><br><a href="Soft-Skills-Playlist/13-phoenix-project/00-index.md"><strong>۱۲. <bdi dir="ltr">The Phoenix Project</bdi></strong></a></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/17-scaling-people/00-index.md"><img src="Soft-Skills-Playlist/17-scaling-people/cover.jpg" width="110" alt="جلد Scaling People"><br>۱۷. Scaling People</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/18-engineering-executives-primer/00-index.md"><img src="Soft-Skills-Playlist/18-engineering-executives-primer/cover.jpg" width="110" alt="جلد The Engineering Executive’s Primer"><br>۱۸. The Engineering Executive’s Primer</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/19-overcoming-organizational-defenses/00-index.md"><img src="Soft-Skills-Playlist/19-overcoming-organizational-defenses/cover.jpg" width="110" alt="جلد Overcoming Organizational Defenses"><br>۱۹. Overcoming Organizational Defenses</a></td>
-<td align="center" valign="top"><a href="Soft-Skills-Playlist/20-field-guide-to-human-error/00-index.md"><img src="Soft-Skills-Playlist/20-field-guide-to-human-error/cover.jpg" width="110" alt="جلد The Field Guide to Understanding Human Error"><br>۲۰. The Field Guide to Understanding Human Error</a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/12-team-topologies/00-index.md"><img src="Soft-Skills-Playlist/12-team-topologies/gallery-photo.jpg" width="200" alt="جلد Team Topologies"></a><br><a href="Soft-Skills-Playlist/12-team-topologies/00-index.md"><strong>۱۳. <bdi dir="ltr">Team Topologies</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/14-accelerate/00-index.md"><img src="Soft-Skills-Playlist/14-accelerate/cover.jpg" width="200" alt="جلد Accelerate"></a><br><a href="Soft-Skills-Playlist/14-accelerate/00-index.md"><strong>۱۴. <bdi dir="ltr">Accelerate</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/15-fifth-discipline/00-index.md"><img src="Soft-Skills-Playlist/15-fifth-discipline/cover.jpg" width="200" alt="جلد The Fifth Discipline"></a><br><a href="Soft-Skills-Playlist/15-fifth-discipline/00-index.md"><strong>۱۵. <bdi dir="ltr">The Fifth Discipline</bdi></strong></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/16-good-strategy-bad-strategy/00-index.md"><img src="Soft-Skills-Playlist/16-good-strategy-bad-strategy/gallery-photo.jpg" width="200" alt="جلد Good Strategy/Bad Strategy"></a><br><a href="Soft-Skills-Playlist/16-good-strategy-bad-strategy/00-index.md"><strong>۱۶. <bdi dir="ltr">Good Strategy/Bad Strategy</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/17-scaling-people/00-index.md"><img src="Soft-Skills-Playlist/17-scaling-people/cover.jpg" width="200" alt="جلد Scaling People"></a><br><a href="Soft-Skills-Playlist/17-scaling-people/00-index.md"><strong>۱۷. <bdi dir="ltr">Scaling People</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/18-engineering-executives-primer/00-index.md"><img src="Soft-Skills-Playlist/18-engineering-executives-primer/cover.jpg" width="200" alt="جلد The Engineering Executive’s Primer"></a><br><a href="Soft-Skills-Playlist/18-engineering-executives-primer/00-index.md"><strong>۱۸. <bdi dir="ltr">The Engineering Executive’s Primer</bdi></strong></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/19-overcoming-organizational-defenses/00-index.md"><img src="Soft-Skills-Playlist/19-overcoming-organizational-defenses/cover.jpg" width="200" alt="جلد Overcoming Organizational Defenses"></a><br><a href="Soft-Skills-Playlist/19-overcoming-organizational-defenses/00-index.md"><strong>۱۹. <bdi dir="ltr">Overcoming Organizational Defenses</bdi></strong></a></td>
+<td align="center" valign="top"><a href="Soft-Skills-Playlist/20-field-guide-to-human-error/00-index.md"><img src="Soft-Skills-Playlist/20-field-guide-to-human-error/cover.jpg" width="200" alt="جلد The Field Guide to Understanding Human Error"></a><br><a href="Soft-Skills-Playlist/20-field-guide-to-human-error/00-index.md"><strong>۲۰. <bdi dir="ltr">The Field Guide to Understanding Human Error</bdi></strong></a></td>
 </tr>
 </table>
+
+<details>
+<summary>منابع سه عکس کتاب چاپی</summary>
+
+- [An Elegant Puzzle، وب‌سایت ویل لارسن](https://lethain.com/elegant-puzzle/)
+- [Team Topologies، عکس آنتونی گارونه](https://atgarone.medium.com/book-review-team-topologies-dd3f44c034f2)
+- [Good Strategy/Bad Strategy، تصویر نسخهٔ چاپی](https://img.kilimall.com/c/obs/seller/100004966/goods_image/250218184823_935d13f674100fa0b120c367c23762a2.jpg)
+
+</details>
 
 ## فهرست اولیهٔ ۱۲ کتاب
 
