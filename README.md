@@ -4,7 +4,7 @@
 
 راهنمای فارسی ۲۰ کتاب برای مسیر مهندس نرم‌افزار، تک‌لید، معمار، مدیر مهندسی و CTO. هر جلد، فهرست فصل‌های همان کتاب را باز می‌کند. شمارهٔ کنار جلد، ترتیب مطالعه در پلی‌لیست است.
 
-[شروع از درس اول](Soft-Skills-Playlist/01-effective-engineer/01-chapter.md) · [مسیر کامل مطالعه](Soft-Skills-Playlist/00-START-HERE.md) · [کارگاه تمرین‌ها](Soft-Skills-Playlist/01-PRACTICE-LAB.md)
+[شروع از درس اول](Soft-Skills-Playlist/01-effective-engineer/01-chapter.md) · [مسیر کامل مطالعه](Soft-Skills-Playlist/00-START-HERE.md) · [کارگاه تمرین‌ها](Soft-Skills-Playlist/01-PRACTICE-LAB.md) · [متن ۲۰ کتاب](#books)
 
 <table dir="rtl">
 <tr>
@@ -69,25 +69,33 @@
 
 </details>
 
-## فهرست اولیهٔ ۱۲ کتاب
+<a id="books"></a>
 
-این جدول ترتیب اولیهٔ مطالعه را حفظ می‌کند. پیوند هر کتاب فایل PDF را در پوشهٔ خودش باز می‌کند.
+## فهرست مطالعهٔ ۲۰ کتاب
 
-| ترتیب | حوزه | کتاب | مفاهیم کلیدی | وضعیت در این پوشه | صفحهٔ RefHub |
-| ---: | --- | --- | --- | --- | --- |
-| ۱ | تفکر سیستمی | Thinking in Systems: A Primer | Feedback Loops, System Traps | [PDF موجود](Soft-Skills-Playlist/05-thinking-in-systems/01%20-%20Thinking%20in%20Systems.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/thinking-in-systems-a-primer/) |
-| ۲ | سازمان یادگیرنده | The Fifth Discipline: The Art & Practice of the Learning Organization | Double-loop Learning, Mental Models | [PDF موجود](Soft-Skills-Playlist/15-fifth-discipline/02%20-%20The%20Fifth%20Discipline.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/the-fifth-discipline-the-art-practice-of-the-learning-organization/) |
-| ۳ | رفتار تدافعی | Overcoming Organizational Defenses | Defensive Routines | [PDF کامل در پوشهٔ کتاب](Soft-Skills-Playlist/19-overcoming-organizational-defenses/Overcoming%20Organizational%20Defenses.pdf) | [فهرست Open Library](https://openlibrary.org/books/OL2198550M/Overcoming_organizational_defenses) |
-| ۴ | امنیت روانی | The Fearless Organization | Psychological Safety | [PDF موجود](Soft-Skills-Playlist/10-fearless-organization/04%20-%20The%20Fearless%20Organization.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/the-fearless-organization-creating-psychological-safety-in-the-workplace-for-learning-innovation-and-growth/) |
-| ۵ | مذاکره | Getting to Yes | Interest-based Negotiation | [PDF موجود؛ نسخهٔ ۹۰ صفحه‌ای](Soft-Skills-Playlist/07-getting-to-yes/05%20-%20Getting%20to%20Yes.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/getting-to-yes-negotiating-agreement-without-giving-in/) |
-| ۶ | مدیریت تعارض | Difficult Conversations | Assertiveness, Difficult Conversations | [PDF موجود](Soft-Skills-Playlist/06-difficult-conversations/06%20-%20Difficult%20Conversations.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/difficult-conversations-how-to-discuss-what-matters-most/) |
-| ۷ | مدیریت مهندسی | The Manager's Path | Engineering Management | [PDF موجود](Soft-Skills-Playlist/08-managers-path/07%20-%20The%20Managers%20Path.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/the-managers-path-a-guide-for-tech-leaders-navigating-growth-and-change/) |
-| ۸ | رهبری سازمانی | High Output Management | Delegation, Accountability | [PDF موجود](Soft-Skills-Playlist/09-high-output-management/08%20-%20High%20Output%20Management.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/high-output-management/) |
-| ۹ | مدیریت فناوری اطلاعات | The Phoenix Project | Flow, Bottlenecks, Silos | [PDF موجود](Soft-Skills-Playlist/13-phoenix-project/09%20-%20The%20Phoenix%20Project.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/the-phoenix-project-a-novel-about-it-devops-and-helping-your-business-win/) |
-| ۱۰ | معماری نرم‌افزار | Fundamentals of Software Architecture | Trade-offs, Architecture Decisions | [PDF موجود](Soft-Skills-Playlist/03-fundamentals-of-software-architecture/10%20-%20Fundamentals%20of%20Software%20Architecture.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/fundamentals-of-software-architecture-an-engineering-approach/) |
-| ۱۱ | مدیریت خطا | The Field Guide to Understanding 'Human Error' | Just Culture, Human Error | [PDF کامل ویرایش سوم](Soft-Skills-Playlist/20-field-guide-to-human-error/The%20Field%20Guide%20to%20Understanding%20Human%20Error%20-%20Third%20Edition.pdf) | [صفحهٔ ناشر](https://www.routledge.com/link/link/p/book/9781472439048) |
-| ۱۲ | مدیریت وابستگی سازمانی | Team Topologies | Team Boundaries, Cognitive Load | [PDF موجود](Soft-Skills-Playlist/12-team-topologies/12%20-%20Team%20Topologies.pdf) | [مشاهده](https://refhub.ir/fa/refrence_detail/team-topologies-organizing-business-and-technology-teams-for-fast-flow/) |
+نام کتاب، فهرست خلاصه‌های فارسی آن را باز می‌کند. برای رفتن مستقیم به درس اول یا متن اصلی از ستون‌های کنار نام استفاده کن.
 
-نسخهٔ کامل هر ۱۲ کتاب از همین جدول باز می‌شود. خلاصهٔ فارسی هر فصل و ترتیب پیشنهادی برای مسیر شغلی در [پلی‌لیست ۲۰ کتابی](Soft-Skills-Playlist/00-START-HERE.md) آمده است.
+| نوبت | کتاب و خلاصه‌های فارسی | شروع مطالعه | متن اصلی |
+| --- | --- | --- | --- |
+| ۱ | [The Effective Engineer](Soft-Skills-Playlist/01-effective-engineer/00-index.md) | [درس اول](Soft-Skills-Playlist/01-effective-engineer/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/01-effective-engineer/The%20Effective%20Engineer.pdf) |
+| ۲ | [Difficult Conversations](Soft-Skills-Playlist/06-difficult-conversations/00-index.md) | [درس اول](Soft-Skills-Playlist/06-difficult-conversations/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/06-difficult-conversations/06%20-%20Difficult%20Conversations.pdf) |
+| ۳ | [Getting to Yes](Soft-Skills-Playlist/07-getting-to-yes/00-index.md) | [درس اول](Soft-Skills-Playlist/07-getting-to-yes/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/07-getting-to-yes/05%20-%20Getting%20to%20Yes.pdf) |
+| ۴ | [The Fearless Organization](Soft-Skills-Playlist/10-fearless-organization/00-index.md) | [درس اول](Soft-Skills-Playlist/10-fearless-organization/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/10-fearless-organization/04%20-%20The%20Fearless%20Organization.pdf) |
+| ۵ | [The Staff Engineer’s Path](Soft-Skills-Playlist/02-staff-engineers-path/00-index.md) | [درس اول](Soft-Skills-Playlist/02-staff-engineers-path/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/02-staff-engineers-path/The%20Staff%20Engineer%27s%20Path.pdf) |
+| ۶ | [Thinking in Systems](Soft-Skills-Playlist/05-thinking-in-systems/00-index.md) | [درس اول](Soft-Skills-Playlist/05-thinking-in-systems/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/05-thinking-in-systems/01%20-%20Thinking%20in%20Systems.pdf) |
+| ۷ | [Fundamentals of Software Architecture](Soft-Skills-Playlist/03-fundamentals-of-software-architecture/00-index.md) | [درس اول](Soft-Skills-Playlist/03-fundamentals-of-software-architecture/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/03-fundamentals-of-software-architecture/10%20-%20Fundamentals%20of%20Software%20Architecture.pdf) |
+| ۸ | [The Software Architect Elevator](Soft-Skills-Playlist/04-software-architect-elevator/00-index.md) | [درس اول](Soft-Skills-Playlist/04-software-architect-elevator/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/04-software-architect-elevator/The%20Software%20Architect%20Elevator.pdf) |
+| ۹ | [The Manager’s Path](Soft-Skills-Playlist/08-managers-path/00-index.md) | [درس اول](Soft-Skills-Playlist/08-managers-path/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/08-managers-path/07%20-%20The%20Managers%20Path.pdf) |
+| ۱۰ | [High Output Management](Soft-Skills-Playlist/09-high-output-management/00-index.md) | [درس اول](Soft-Skills-Playlist/09-high-output-management/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/09-high-output-management/08%20-%20High%20Output%20Management.pdf) |
+| ۱۱ | [An Elegant Puzzle](Soft-Skills-Playlist/11-an-elegant-puzzle/00-index.md) | [درس اول](Soft-Skills-Playlist/11-an-elegant-puzzle/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/11-an-elegant-puzzle/An%20Elegant%20Puzzle.pdf) |
+| ۱۲ | [The Phoenix Project](Soft-Skills-Playlist/13-phoenix-project/00-index.md) | [درس اول](Soft-Skills-Playlist/13-phoenix-project/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/13-phoenix-project/09%20-%20The%20Phoenix%20Project.pdf) |
+| ۱۳ | [Team Topologies](Soft-Skills-Playlist/12-team-topologies/00-index.md) | [درس اول](Soft-Skills-Playlist/12-team-topologies/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/12-team-topologies/12%20-%20Team%20Topologies.pdf) |
+| ۱۴ | [Accelerate](Soft-Skills-Playlist/14-accelerate/00-index.md) | [درس اول](Soft-Skills-Playlist/14-accelerate/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/14-accelerate/Accelerate.pdf) |
+| ۱۵ | [The Fifth Discipline](Soft-Skills-Playlist/15-fifth-discipline/00-index.md) | [درس اول](Soft-Skills-Playlist/15-fifth-discipline/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/15-fifth-discipline/02%20-%20The%20Fifth%20Discipline.pdf) |
+| ۱۶ | [Good Strategy/Bad Strategy](Soft-Skills-Playlist/16-good-strategy-bad-strategy/00-index.md) | [درس اول](Soft-Skills-Playlist/16-good-strategy-bad-strategy/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/16-good-strategy-bad-strategy/Good%20Strategy%20Bad%20Strategy.pdf) |
+| ۱۷ | [Scaling People](Soft-Skills-Playlist/17-scaling-people/00-index.md) | [درس اول](Soft-Skills-Playlist/17-scaling-people/01-chapter.md) | [متن آنلاین](https://www.scribd.com/document/833619659/Scaling-People-Tactics-for-Management-and-Company-Building-Claire-Hughes-Johnson-Z-Library) · [دفترچهٔ تمرین (PDF)](Soft-Skills-Playlist/17-scaling-people/sources/Scaling%20People%20-%20Official%20Workbook.pdf) |
+| ۱۸ | [The Engineering Executive’s Primer](Soft-Skills-Playlist/18-engineering-executives-primer/00-index.md) | [درس اول](Soft-Skills-Playlist/18-engineering-executives-primer/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/18-engineering-executives-primer/The%20Engineering%20Executives%20Primer.pdf) |
+| ۱۹ | [Overcoming Organizational Defenses](Soft-Skills-Playlist/19-overcoming-organizational-defenses/00-index.md) | [درس اول](Soft-Skills-Playlist/19-overcoming-organizational-defenses/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/19-overcoming-organizational-defenses/Overcoming%20Organizational%20Defenses.pdf) |
+| ۲۰ | [The Field Guide to Understanding Human Error](Soft-Skills-Playlist/20-field-guide-to-human-error/00-index.md) | [درس اول](Soft-Skills-Playlist/20-field-guide-to-human-error/01-chapter.md) | [PDF کتاب](Soft-Skills-Playlist/20-field-guide-to-human-error/The%20Field%20Guide%20to%20Understanding%20Human%20Error%20-%20Third%20Edition.pdf) |
 
 </div>
